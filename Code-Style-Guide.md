@@ -4,3 +4,8 @@
 * Two space indents. Don't use tabs anywhere.
 * No trailing whitespace, except in markdown files where a linebreak must be forced.
 * Files must end in a new line
+
+## Testing
+
+* 100% test coverage is a good goal to strive for, even if it's not always practical to reach it.
+* Unit tests are written following the "it should..." format
