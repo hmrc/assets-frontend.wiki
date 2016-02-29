@@ -8,7 +8,7 @@ The component library is generated as part of the `./server.sh dev` task, or by 
 
 Each component should have one documentation block describing that particular component's various states.
 
-Add a multiline comment above the module you wish to document. Each block consists of two required parts and a few optional parts:
+Add a multiline comment above the component you wish to document. Each block consists of two required parts and a few optional parts:
 
 * A heading (required)
 * A description of what the style does or looks like (optional)
