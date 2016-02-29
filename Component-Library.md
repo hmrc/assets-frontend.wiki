@@ -47,7 +47,7 @@ See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-docum
 
 # Templates
 
-The template that the output is generated with lives in the [component-library-template](https://github.com/hmrc/component-library-template/) repo.
+The template that the output is generated from lives in the [component-library-template](https://github.com/hmrc/component-library-template/) repo.
 
 These are included in this project as a dependency in `package.json`
 
