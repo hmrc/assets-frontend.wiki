@@ -18,6 +18,7 @@ Add a multiline comment above the component you wish to document. Each block con
 * A list of modifier classes or pseudo-classes and how they modify the style (optional)
 * A reference to the style's position in the style guide (required)
 
+The component and modifier descriptions support [markdown](https://daringfireball.net/projects/markdown/syntax) 
 ### Example:
 ```
 /*
