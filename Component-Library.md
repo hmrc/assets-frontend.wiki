@@ -51,7 +51,7 @@ See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-docum
 
 ## Custom comment tags
 The tag `ComponentData enables data associated with the component to be included on the components page e.g the autoComplete requires a JSON array of country objects on the page. 
-Just start a paragraph in your section with `ComponentData:`.
+Just start a paragraph in your section with `ComponentData:`
 
 ## Templates
 
