@@ -49,6 +49,10 @@ Styleguide Buttons
 
 See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-documentation) documentation on formatting
 
+## Custom comment tags
+The tag `ComponentData enables data associated with the component to be included on the components page e.g the autoComplete requires a JSON array of country objects on the page. 
+Just start a paragraph in your section with `ComponentData:`.
+
 ## Templates
 
 The template that the output is generated from lives in the [component-library-template](https://github.com/hmrc/component-library-template/) repo.
