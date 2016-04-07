@@ -55,7 +55,7 @@ See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-docum
 ## Custom comment tags
 
 ### Example Data
-The tag `Example Data` enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
+The tag <code>Example Data:</code> enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
 Just start a paragraph in your section with <code>Example Data:</code> and include the `JavaScript` after it.
 
 ## Templates
