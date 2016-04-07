@@ -30,10 +30,8 @@ A standard button suitable for clicking. Also, *markdown* works.
 Markup:
 <div class="button {{modifier_class}}">Button text</div>
 
-ComponentData:
-<script type="text/javascript">
+Example Data:
 var example = ['testData', 'testDataOther'];
-</script>
 
 :hover   - Highlights when hovering.
 .button--primary - Indicates button is the primary action.
@@ -55,8 +53,10 @@ Styleguide Buttons
 See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-documentation) documentation on formatting
 
 ## Custom comment tags
-The tag `ComponentData` enables data associated with the component to be included on the components page e.g the autoComplete requires a JSON array of country objects on the page. 
-Just start a paragraph in your section with <code>ComponentData:</code>
+
+### Example Data
+The tag `Example Data` enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
+Just start a paragraph in your section with <code>Example Data:</code> and include the `JavaScript` after it.
 
 ## Templates
 
