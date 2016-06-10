@@ -30,6 +30,9 @@ A standard button suitable for clicking. Also, *markdown* works.
 Markup:
 <div class="button {{modifier_class}}">Button text</div>
 
+Experimental:
+Experimental means it's not an established component/design pattern. it's being A/B tested so isn't being served to everyone. it's just as likely to be removed as kept in an upcoming version.
+
 Example Data:
 var example = ['testData', 'testDataOther'];
 
