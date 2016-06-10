@@ -30,9 +30,6 @@ A standard button suitable for clicking. Also, *markdown* works.
 Markup:
 <div class="button {{modifier_class}}">Button text</div>
 
-Experimental:
-Experimental means it's not an established component/design pattern. it's being A/B tested so isn't being served to everyone. it's just as likely to be removed as kept in an upcoming version.
-
 Example Data:
 var example = ['testData', 'testDataOther'];
 
@@ -56,6 +53,12 @@ Styleguide Buttons
 See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-documentation) documentation on formatting
 
 ## Custom comment tags
+
+### Experimental
+Experimental means it's not an established component/design pattern. It's being A/B tested so isn't being served to everyone. It's just as likely to be removed as kept in an upcoming version. To mark a comments as experimental place "Experimental: " at the start of the comments description.
+
+### Deprecated
+Deprecated means this component/design pattern is no longer to be used and it will be removed in an upcoming version of assets frontend. To mark an example as deprecated place "Deprecated: " at the start of the comments description.
 
 ### Example Data
 The tag <code>Example Data:</code> enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
