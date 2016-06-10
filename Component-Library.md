@@ -55,7 +55,13 @@ See the [kss-node](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-docum
 ## Custom comment tags
 
 ### Experimental
-Experimental means it's not an established component/design pattern. It's being A/B tested so isn't being served to everyone. It's just as likely to be removed as kept in an upcoming version. To mark a comments as experimental place "Experimental: " at the start of the comments description.
+Experimental means it's 
+- not an established component/design pattern
+- It's being A/B tested so isn't being served to everyone
+- It's just as likely to be removed as kept in an upcoming version. 
+- It depends on unnecessary helpers and is in need of a refactor. 
+
+To mark a comments as experimental place "Experimental: " at the start of the comments description.
 
 ### Deprecated
 Deprecated means this component/design pattern is no longer to be used and it will be removed in an upcoming version of assets frontend. To mark an example as deprecated place "Deprecated: " at the start of the comments description.
