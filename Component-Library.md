@@ -23,9 +23,9 @@ Add a multiline comment above the component you wish to document. Each block con
 ### Example:
 ```
 /*
-Buttons
+Component Title
 
-A standard button suitable for clicking. Also, *markdown* works.
+This is a component description. Also, *markdown* is accepted.
 
 Markup:
 <div class="button {{modifier_class}}">Button text</div>
@@ -35,10 +35,10 @@ Background: dark
 Example Data:
 var example = ['testData', 'testDataOther'];
 
-:hover   - Highlights when hovering.
-.button--primary - Indicates button is the primary action.
+:hover               - Pseudo-class example.
+.component--modifier - Component modifier class.
 
-Styleguide Buttons
+Styleguide: Section.Seb-section
 */
 
 .button {
@@ -63,7 +63,7 @@ Experimental means it's
 - It's just as likely to be removed as kept in an upcoming version. 
 - It depends on unnecessary helpers and is in need of a refactor. 
 
-To mark a comments as experimental place "Experimental: " at the start of the comments description.
+To mark a comments as experimental place "Experimental: " at the start of the description.
 
 ### Deprecated
 Deprecated means this component/design pattern is no longer to be used and it will be removed in an upcoming version of assets frontend. To mark an example as deprecated place "Deprecated: " at the start of the comments description.
