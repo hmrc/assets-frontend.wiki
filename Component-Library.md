@@ -33,6 +33,8 @@ Markup:
 Example Data:
 var example = ['testData', 'testDataOther'];
 
+Background: dark
+
 :hover   - Highlights when hovering.
 .button--primary - Indicates button is the primary action.
 
