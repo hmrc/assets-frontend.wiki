@@ -63,10 +63,14 @@ Experimental means it's
 - It's just as likely to be removed as kept in an upcoming version. 
 - It depends on unnecessary helpers and is in need of a refactor. 
 
-To mark a comments as experimental place "Experimental: " at the start of the description.
+To mark a comments as experimental place `Experimental: ` at the start of the description.
+
+e.g. `Experimental: This is an experimental component description. Also, *markdown* is accepted.`
 
 ### Deprecated
-Deprecated means this component/design pattern is no longer to be used and it will be removed in an upcoming version of assets frontend. To mark an example as deprecated place "Deprecated: " at the start of the comments description.
+Deprecated means this component/design pattern is no longer to be used and it will be removed in an upcoming version of assets frontend. To mark an example as deprecated place `Deprecated: ` at the start of the comments description.
+
+e.g. `Deprecated: This is a deprecated component description. Also, *markdown* is accepted.`
 
 ### Example Data
 The tag <code>Example Data:</code> enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
