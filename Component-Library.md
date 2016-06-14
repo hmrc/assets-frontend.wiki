@@ -71,7 +71,7 @@ The tag <code>Example Data:</code> enables `JavaScript` data associated with the
 Just start a paragraph in your section with <code>Example Data:</code> and include the `JavaScript` after it.
 
 ### Background
-The tag <code>Background: dark</code> enables a dark background on the component example element. This is useful if your component is white and you need to show it on a dark background.
+The tag <code>Background: dark</code> enables a dark background on the component example element. This is useful if your component is white and you need to show it on a dark background. Just add <code>Background: dark</code> within your comment
 
 ## Templates
 
