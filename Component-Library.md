@@ -30,10 +30,10 @@ A standard button suitable for clicking. Also, *markdown* works.
 Markup:
 <div class="button {{modifier_class}}">Button text</div>
 
+Background: dark
+
 Example Data:
 var example = ['testData', 'testDataOther'];
-
-Background: dark
 
 :hover   - Highlights when hovering.
 .button--primary - Indicates button is the primary action.
