@@ -70,6 +70,9 @@ Deprecated means this component/design pattern is no longer to be used and it wi
 The tag <code>Example Data:</code> enables `JavaScript` data associated with the component to be included on the components page *e.g* the autoComplete requires a global array of country objects on the page. 
 Just start a paragraph in your section with <code>Example Data:</code> and include the `JavaScript` after it.
 
+### Background
+The tag <code>Background: dark</code> enables a dark background on the component example element. This is useful if your component is white and you need to show it on a dark background.
+
 ## Templates
 
 The template that the output is generated from lives in the [component-library-template](https://github.com/hmrc/component-library-template/) repo.
