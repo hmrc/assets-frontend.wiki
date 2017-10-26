@@ -1,3 +1,5 @@
+:rotating_light: The Component Library has been deprecated in favour of the [HMRC Design System](http://hmrc.github.io/assets-frontend/). If your service relies on a component or pattern that doesn’t appear in the HMRC Design System then please follow the [Design System contribution guidelines](#). :rotating_light:
+
 ## Running it locally
 
 The component library is generated as part of the `./server.sh dev` task, or by running `npm start` from the project root.
