@@ -1,4 +1,6 @@
-:rotating_light: The Component Library has been deprecated in favour of the [HMRC Design System](http://hmrc.github.io/assets-frontend/). If your service relies on a component or pattern that doesn’t appear in the HMRC Design System then please follow the [Design System contribution guidelines](#). :rotating_light:
+:rotating_light: **The Component Library has been deprecated in favour of the [HMRC Design System](http://hmrc.github.io/assets-frontend/).**:rotating_light: 
+
+**If your service relies on a component or pattern that doesn’t appear in the HMRC Design System then please follow the [Design System contribution guidelines](#).**
 
 ## Running it locally
 
