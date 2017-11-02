@@ -12,9 +12,9 @@ $ sm --start ASSETS_FRONTEND
 
 **Caution: Because there's no way for service manager to know which version you frontend requires, it will download every released version of assets-frontend available. This will take a very long time!**
 
-## Using assets-frontend in a profile
+## Starting assets-frontend in a profile
 
-To avoid downloading every version of assets-frontend ever, you can add `ASSETS_FRONTEND` to your service's profile.
+To avoid downloading every version of assets-frontend ever, you can add `ASSETS_FRONTEND` to your service's [profile](https://github.com/hmrc/service-manager/wiki/Real-World-Usage#enter-profilesjson).
 
 When run as part of a profile, service-manager will determine which versions your frontends require and **only** download those versions.
 
