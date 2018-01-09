@@ -1,5 +1,5 @@
 ## Unit tests
-Once you’ve made your changes, run the JavaScript tests to make sure they pass, 
+Once you’ve made your changes, run the JavaScript tests to make sure they pass 
 
 `run: npm test`
 
