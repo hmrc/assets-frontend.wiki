@@ -16,4 +16,4 @@ To compare your changes please checkout the branch with your changes on then run
 
 `npm run vrt:compare`
 
-Your results will be output to vrt-output/report
+Your results will be output to `vrt-output/report`
